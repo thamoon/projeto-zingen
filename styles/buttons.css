@@ -29,7 +29,7 @@
 
     -webkit-background-clip: initial;
     background-clip: initial;
-    color: var(--btn-color);
+    color: inherit;
 }
 
 .btn.primary {
