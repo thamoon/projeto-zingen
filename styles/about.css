@@ -8,6 +8,6 @@
 
 @media (width <= 80em) {
     #about {
-        padding-top: 3rem;
+        padding-block: 3rem;
     }
 }
