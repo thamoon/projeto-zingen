@@ -53,25 +53,25 @@
 
 .btn[aria-label] {
     position: relative;
-
-    &::before {
-        content: '';
-        position: absolute;
-        border-radius: inherit;
-        inset: 1.5px;
-        background-color: var(--background-color);
-    }
-
-    &::after {
-        content: attr(aria-label);
-        background-color: var(--btn-bg-color);
-        -webkit-background-clip: text;
-        background-clip: text;
-        color: transparent;
-        position: relative;
-        z-index: 1;
-    }
-}
+  }
+  
+  .btn[aria-label]::before {
+    content: '';
+    position: absolute;
+    border-radius: inherit;
+    inset: 1px;
+    background-color: var(--background-color);
+  }
+  
+  .btn[aria-label]::after {
+    content: attr(aria-label);
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+  
+    /* CASO queira cor sólida */
+    color: var(--btn-bg-color);
+  }
 
 @media (width >= 80em) {  
     .btn-sm {
